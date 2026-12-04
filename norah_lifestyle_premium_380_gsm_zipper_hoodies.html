@@ -1,0 +1,2149 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>NORAH LIFESTYLE — Premium 380+ GSM Zipper Hoodies</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Luxury Display) & Plus Jakarta Sans / Inter (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            sand: '#F3EFEA',
+            charcoal: '#1A1A1A',
+            gold: {
+              DEFAULT: '#C5A059',
+              light: '#DFC48B',
+              dark: '#A4803B',
+              tint: '#FBF7EE'
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          boxShadow: {
+            'luxe': '0 10px 30px -5px rgba(26, 26, 26, 0.06), 0 4px 12px -2px rgba(197, 160, 89, 0.08)',
+            'gold-glow': '0 8px 24px -4px rgba(197, 160, 89, 0.35)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom polish for native app feel on iPhone & Android */
+    body {
+      background-color: #EFECE6;
+      color: #1A1A1A;
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Hide scrollbars cleanly where horizontal sliders exist */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Checkerboard pattern for transparent PNG preview */
+    .transparency-grid {
+      background-color: #ffffff;
+      background-image: 
+        linear-gradient(45deg, #eaeaea 25%, transparent 25%), 
+        linear-gradient(-45deg, #eaeaea 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #eaeaea 75%), 
+        linear-gradient(-45deg, transparent 75%, #eaeaea 75%);
+      background-size: 14px 14px;
+      background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+    }
+
+    /* Smooth bottom sheet animation */
+    @keyframes sheetUp {
+      from { transform: translateY(100%); opacity: 0.7; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .animate-sheet-up {
+      animation: sheetUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.2s ease-out forwards;
+    }
+
+    /* Custom gold range slider */
+    input[type="range"] {
+      accent-color: #C5A059;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-white">
+
+  <!-- Main Mobile-First Container (Centered luxury boutique frame on desktop, 100% fluid on mobile) -->
+  <div class="max-w-[480px] mx-auto min-h-screen bg-cream shadow-2xl relative pb-28 border-x border-[#E8E2D9]">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-charcoal text-cream text-[11px] tracking-wide py-2 px-4 text-center font-medium flex items-center justify-center gap-2">
+      <span class="inline-block w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+      <span>২টি বা বেশি Hoodie নিলেই <strong class="text-gold-light">৳650/pc</strong> (প্রতি পিসে ৳50 ছাড়!) • Custom DTF Print Available</span>
+    </div>
+
+    <!-- Brand Header -->
+    <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur-md border-b border-[#EAE4DC] px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <img data-asset="logo" src="./img1.png" alt="NORAH LIFESTYLE Logo" onerror="handleImageFallback(this, 'logo')" class="w-11 h-11 object-contain rounded-xl bg-white p-0.5 shadow-sm border border-[#EDE7DE]" />
+        <div>
+          <h1 class="font-serif text-xl font-bold tracking-wide text-charcoal leading-none">NORAH LIFESTYLE</h1>
+          <p class="text-[10px] tracking-[0.14em] uppercase text-gold-dark font-semibold mt-0.5">Women's Winter Signature</p>
+        </div>
+      </a>
+
+      <!-- Header Bag Button -->
+      <button onclick="scrollToCheckout()" class="relative flex items-center gap-1.5 bg-white border border-[#E5DEC9] hover:border-gold px-3 py-2 rounded-full shadow-sm transition active:scale-95">
+        <svg class="w-4 h-4 text-charcoal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+        </svg>
+        <span class="text-xs font-semibold text-charcoal" id="headerCartTotal">৳699</span>
+        <span id="headerCartBadge" class="bg-gold text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">1</span>
+      </button>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section id="top" class="px-4 pt-5 pb-4">
+      <div class="bg-white rounded-3xl p-5 shadow-luxe border border-[#EFE9E0] relative overflow-hidden">
+        <!-- Subtle gold corner accent -->
+        <div class="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-gold/10 pointer-events-none"></div>
+
+        <div class="flex items-center justify-between gap-2 mb-2.5">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="bg-gold-tint text-gold-dark border border-gold/30 text-[11px] font-semibold px-2.5 py-0.5 rounded-full">
+              380+ GSM Heavy Fleece
+            </span>
+            <span class="bg-sand text-charcoal/80 text-[11px] font-medium px-2.5 py-0.5 rounded-full">
+              Metal Zipper
+            </span>
+          </div>
+          <img data-asset="logo" src="./img1.png" alt="NORAH Badge" onerror="handleImageFallback(this, 'logo')" class="w-10 h-10 object-contain rounded-full bg-cream p-0.5 border border-[#EAE3D8] shrink-0" />
+        </div>
+
+        <h2 class="font-serif text-[27px] leading-[1.18] font-bold text-charcoal">
+          Winter-er Best Comfort & <span class="text-gold-dark italic">Premium Look</span> — Zipper Hoodie
+        </h2>
+        <p class="text-xs text-neutral-600 mt-2 leading-relaxed">
+          একপাশে ব্রাশ করা <strong>380+ GSM</strong> প্রিমিয়াম ফ্লিস ফেব্রিক, হেভি মেটাল জিপার আর আরামদায়ক বড় হুড। নিচের যেকোনো কালারে ট্যাপ করে আপনার সাইজ সিলেক্ট করুন অথবা পছন্দের ছবি দিয়ে <strong>Custom DTF Print</strong> করিয়ে নিন!
+        </p>
+
+        <!-- Pricing Highlight Strip -->
+        <div class="mt-4 grid grid-cols-2 gap-2.5">
+          <div class="bg-cream rounded-2xl p-3 border border-[#EAE3D8]">
+            <p class="text-[11px] text-neutral-500 font-medium">১ পিস নিলে (Single)</p>
+            <div class="flex items-baseline gap-1.5 mt-0.5">
+              <span class="text-lg font-bold text-charcoal">৳699</span>
+              <span class="text-[11px] text-neutral-400">/ পিস</span>
+            </div>
+          </div>
+          <div class="bg-gold-tint rounded-2xl p-3 border border-gold/40 relative">
+            <span class="absolute -top-2 right-2 bg-gold text-white text-[9px] font-bold tracking-wider px-2 py-0.5 rounded-full shadow-sm">
+              ৫০৳ ছাড় / পিস
+            </span>
+            <p class="text-[11px] text-gold-dark font-semibold">২টি বা তার বেশি (Combo)</p>
+            <div class="flex items-baseline gap-1.5 mt-0.5">
+              <span class="text-lg font-bold text-charcoal">৳650</span>
+              <span class="text-[11px] text-neutral-500 line-through">৳699</span>
+              <span class="text-[10px] text-gold-dark font-semibold">/ পিস</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Color Product Grid Section -->
+    <section id="collection" class="px-4 py-3">
+      <div class="flex items-end justify-between mb-3">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-widest text-gold-dark">6 Signature Shades</span>
+          <h3 class="font-serif text-2xl font-bold text-charcoal leading-tight">পছন্দের কালার বেছে নিন</h3>
+        </div>
+        <button type="button" onclick="openPhotoManager()" class="text-[11px] font-semibold bg-white border border-[#E5DEC9] hover:border-gold text-charcoal px-2.5 py-1.5 rounded-full shadow-xs flex items-center gap-1 active:scale-95 transition">
+          <span>🖼️</span>
+          <span>Manage Photos</span>
+        </button>
+      </div>
+
+      <!-- 2-Column Mobile Grid -->
+      <div id="productGrid" class="grid grid-cols-2 gap-3.5">
+        <!-- Rendered dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- Fabric & Size Specifications Card -->
+    <section class="px-4 py-3">
+      <div class="bg-white rounded-3xl p-4 shadow-luxe border border-[#EFE9E0]">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="font-serif text-xl font-bold text-charcoal">Hoodie Details & Size Chart</h3>
+          <span class="text-[11px] bg-sand px-2.5 py-1 rounded-full font-medium text-neutral-700">Sizes: S – 2XL</span>
+        </div>
+
+        <ul class="space-y-1.5 text-xs text-neutral-700 mb-4 bg-cream p-3 rounded-2xl border border-[#EDE6DC]">
+          <li class="flex items-center gap-2">
+            <span class="text-gold-dark font-bold">✦</span>
+            <span><strong>Material:</strong> Fleece one side brush (GSM 380+) — খুব সফট ও আরামদায়ক</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="text-gold-dark font-bold">✦</span>
+            <span><strong>Zipper:</strong> Premium Metal Zipper (মজবুত ও স্মুথ)</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="text-gold-dark font-bold">✦</span>
+            <span><strong>Features:</strong> Large hood, Kangaroo Pocket & Drawstring Attached</span>
+          </li>
+        </ul>
+
+        <!-- Clean Size Chart Table -->
+        <div class="overflow-hidden rounded-2xl border border-[#EAE3D8]">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="bg-charcoal text-cream text-[11px] uppercase tracking-wider">
+                <th class="py-2 px-3">Size</th>
+                <th class="py-2 px-2">Chest</th>
+                <th class="py-2 px-2">Length</th>
+                <th class="py-2 px-3">Sleeve</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#EFE9E0] bg-white">
+              <tr><td class="py-2 px-3 font-bold text-charcoal">S</td><td class="py-2 px-2">40"</td><td class="py-2 px-2">26"</td><td class="py-2 px-3">22"</td></tr>
+              <tr class="bg-cream/60"><td class="py-2 px-3 font-bold text-charcoal">M</td><td class="py-2 px-2">42"</td><td class="py-2 px-2">27"</td><td class="py-2 px-3">23"</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-charcoal">L</td><td class="py-2 px-2">44"</td><td class="py-2 px-2">28"</td><td class="py-2 px-3">24"</td></tr>
+              <tr class="bg-cream/60"><td class="py-2 px-3 font-bold text-charcoal">XL</td><td class="py-2 px-2">46"</td><td class="py-2 px-2">29"</td><td class="py-2 px-3">25"</td></tr>
+              <tr><td class="py-2 px-3 font-bold text-charcoal">2XL</td><td class="py-2 px-2">48"</td><td class="py-2 px-2">30"</td><td class="py-2 px-3">26"</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Bought Together (Random Hoodie Color Upsell) -->
+    <section class="px-4 py-3">
+      <div class="bg-gradient-to-br from-white to-gold-tint rounded-3xl p-4 shadow-luxe border border-gold/40">
+        <div class="flex items-center justify-between mb-2.5">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-gold-dark">Combo Offer • Unlock ৳650/pc</span>
+            <h3 class="font-serif text-xl font-bold text-charcoal">Frequently Bought Together</h3>
+          </div>
+          <button onclick="shuffleFrequentlyBought()" type="button" class="text-[11px] bg-white border border-[#E4DDD3] hover:border-gold px-2.5 py-1.5 rounded-full font-medium text-neutral-700 flex items-center gap-1 active:scale-95 transition">
+            <svg class="w-3.5 h-3.5 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            অন্য কালার দেখুন
+          </button>
+        </div>
+
+        <div id="fbtCard" class="bg-white rounded-2xl p-3 border border-[#EFE8DD] flex items-center gap-3">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Bag / Cart Summary & Checkout Form -->
+    <section id="checkoutSection" class="px-4 py-4">
+      <div class="bg-white rounded-3xl p-5 shadow-luxe border border-[#EFE9E0]">
+        <div class="flex items-center justify-between border-b border-[#EFE9E0] pb-3 mb-4">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-gold-dark">Your Order Bag</span>
+            <h3 class="font-serif text-2xl font-bold text-charcoal">আপনার সিলেক্ট করা Hoodie</h3>
+          </div>
+          <button onclick="openProductModal(products[0].id)" type="button" class="text-xs font-semibold text-gold-dark hover:underline">
+            + আরও যোগ করুন
+          </button>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cartItemsContainer" class="space-y-3 mb-4">
+          <!-- Dynamically rendered cart items -->
+        </div>
+
+        <!-- Live Bill Breakdown -->
+        <div class="bg-cream rounded-2xl p-4 border border-[#EAE2D6] space-y-2 text-xs mb-6">
+          <div class="flex justify-between text-neutral-600">
+            <span>Regular Subtotal (<span id="billTotalQty">1</span> পিস × ৳699)</span>
+            <span id="billRegularSubtotal" class="font-medium">৳699</span>
+          </div>
+
+          <!-- Discount row (Highlighted when qty >= 2) -->
+          <div id="billDiscountRow" class="hidden flex justify-between text-emerald-700 font-semibold bg-emerald-50 px-2.5 py-1.5 rounded-xl border border-emerald-200">
+            <span>Combo Discount (প্রতি পিসে ৳50 ছাড় × <span id="billDiscountQty">2</span> পিস)</span>
+            <span id="billDiscountAmount">- ৳100</span>
+          </div>
+
+          <!-- DTF Print Add-on row -->
+          <div id="billDtfRow" class="hidden flex justify-between text-gold-dark font-semibold">
+            <span>Custom DTF Print Add-on (<span id="billDtfCount">1</span> × ৳200)</span>
+            <span id="billDtfAmount">+ ৳200</span>
+          </div>
+
+          <!-- Auto-adjusted Delivery Charge -->
+          <div class="flex justify-between text-neutral-700">
+            <span>ডেলিভারি চার্জ (<span id="billDeliveryZone" class="font-medium text-charcoal">Select City</span>)</span>
+            <span id="billDeliveryCharge" class="font-semibold">৳80</span>
+          </div>
+
+          <div class="border-t border-[#DFD7CA] pt-2.5 mt-2 flex justify-between items-center">
+            <div>
+              <span class="text-sm font-bold text-charcoal block">সর্বমোট বিল (Grand Total)</span>
+              <span class="text-[10px] text-neutral-500">ডেলিভারি চার্জ ও কাস্টমাইজেশনসহ</span>
+            </div>
+            <span id="billGrandTotal" class="text-xl font-bold text-charcoal">৳779</span>
+          </div>
+        </div>
+
+        <!-- Checkout Form -->
+        <form id="orderForm" onsubmit="handleReviewOrder(event)" class="space-y-5" novalidate>
+
+          <!-- Contact Information -->
+          <div>
+            <h4 class="font-serif text-xl font-bold text-charcoal mb-3 flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-charcoal text-cream text-xs font-sans flex items-center justify-center">1</span>
+              Contact Information
+            </h4>
+            <div class="space-y-3">
+              <div>
+                <label class="block text-xs font-semibold text-neutral-700 mb-1">Full Name <span class="text-red-500">*</span></label>
+                <input type="text" id="custName" required placeholder="Enter your full name"
+                  class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-neutral-700 mb-1">Email</label>
+                <input type="email" id="custEmail" placeholder="your@email.com"
+                  class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-neutral-700 mb-1">Phone Number <span class="text-red-500">*</span></label>
+                <input type="tel" id="custPhone" required placeholder="01XXXXXXXXX" maxlength="14"
+                  class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping Address -->
+          <div class="pt-2 border-t border-[#F0EAE1]">
+            <h4 class="font-serif text-xl font-bold text-charcoal mb-3 flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-charcoal text-cream text-xs font-sans flex items-center justify-center">2</span>
+              Shipping Address
+            </h4>
+            <div class="space-y-3">
+              <div>
+                <label class="block text-xs font-semibold text-neutral-700 mb-1">Detailed Address <span class="text-red-500">*</span></label>
+                <input type="text" id="custAddress" required placeholder="House, Road, Area"
+                  class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition" />
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-1">
+                  <label class="block text-xs font-semibold text-neutral-700">City / District <span class="text-red-500">*</span></label>
+                  <span id="cityDeliveryHint" class="text-[11px] font-semibold text-gold-dark">ঢাকায়: ৳80 | ঢাকার বাইরে: ৳150</span>
+                </div>
+                <select id="custCity" required onchange="updateDeliveryByCity()"
+                  class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition">
+                  <option value="">Select City (শহর সিলেক্ট করুন)</option>
+                  <option value="Dhaka">Dhaka — ঢাকার ভিতরে (ডেলিভারি ৳80)</option>
+                  <option value="Gazipur">Gazipur (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Narayanganj">Narayanganj (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Savar">Savar (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Chattogram">Chattogram (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Sylhet">Sylhet (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Rajshahi">Rajshahi (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Khulna">Khulna (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Barishal">Barishal (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Rangpur">Rangpur (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Mymensingh">Mymensingh (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Cumilla">Cumilla (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Bogura">Bogura (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Cox's Bazar">Cox's Bazar (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Jessore">Jessore (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Brahmanbaria">Brahmanbaria (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Tangail">Tangail (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Narsingdi">Narsingdi (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Noakhali">Noakhali (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Feni">Feni (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Dinajpur">Dinajpur (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Pabna">Pabna (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Kushtia">Kushtia (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Faridpur">Faridpur (ঢাকার বাইরে - ৳150)</option>
+                  <option value="Other District">Other District (ঢাকার বাইরে - ৳150)</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-neutral-700 mb-1">Alt. Phone</label>
+                  <input type="tel" id="custAltPhone" placeholder="01XXXXXXXXX (optional)"
+                    class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-neutral-700 mb-1">Note for Delivery</label>
+                  <input type="text" id="custNote" placeholder="Special instructions (optional)"
+                    class="w-full px-3.5 py-3 rounded-2xl bg-cream border border-[#E2DAD0] text-sm text-charcoal focus:outline-none focus:border-gold focus:bg-white transition" />
+                </div>
+              </div>
+
+              <!-- Delivery Timeline Notice -->
+              <div class="bg-gold-tint border border-gold/30 rounded-2xl px-3.5 py-2.5 flex items-center gap-2.5 text-xs text-charcoal">
+                <svg class="w-4 h-4 text-gold-dark shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
+                </svg>
+                <span class="font-semibold">Delivery within 2-3 Days after confirmation**</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment Method -->
+          <div class="pt-2 border-t border-[#F0EAE1]">
+            <h4 class="font-serif text-xl font-bold text-charcoal mb-3 flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-charcoal text-cream text-xs font-sans flex items-center justify-center">3</span>
+              Payment Method
+            </h4>
+
+            <div class="space-y-2.5" id="paymentMethods">
+              <!-- Cash on Delivery -->
+              <label class="block cursor-pointer">
+                <input type="radio" name="paymentMethod" value="Cash on Delivery" checked onchange="toggleMobileWalletSub(false)" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-[#E6DFD5] bg-cream peer-checked:border-gold peer-checked:bg-gold-tint/60 transition flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center border border-[#EAE2D6] text-base">💵</div>
+                    <div>
+                      <div class="flex items-center gap-2">
+                        <span class="text-sm font-bold text-charcoal">Cash on Delivery</span>
+                        <span class="bg-emerald-600 text-white text-[9px] font-bold uppercase px-2 py-0.5 rounded-full">Popular</span>
+                      </div>
+                      <p class="text-[11px] text-neutral-500">Pay when you receive your order</p>
+                    </div>
+                  </div>
+                  <div class="w-4 h-4 rounded-full border-2 border-gold flex items-center justify-center">
+                    <div class="w-2 h-2 rounded-full bg-gold"></div>
+                  </div>
+                </div>
+              </label>
+
+              <!-- Card Payment -->
+              <label class="block cursor-pointer">
+                <input type="radio" name="paymentMethod" value="Card Payment (Visa/Mastercard/Amex)" onchange="toggleMobileWalletSub(false)" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-[#E6DFD5] bg-cream peer-checked:border-gold peer-checked:bg-gold-tint/60 transition flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center border border-[#EAE2D6] text-base">💳</div>
+                    <div>
+                      <div class="flex items-center gap-2">
+                        <span class="text-sm font-bold text-charcoal">Card Payment</span>
+                        <span class="bg-charcoal text-gold-light text-[9px] font-bold uppercase px-2 py-0.5 rounded-full">Secure</span>
+                      </div>
+                      <p class="text-[11px] text-neutral-500">Visa, Mastercard, Amex</p>
+                    </div>
+                  </div>
+                </div>
+              </label>
+
+              <!-- Mobile Banking: bKash / Nagad / Rocket -->
+              <label class="block cursor-pointer">
+                <input type="radio" name="paymentMethod" value="Mobile Wallet" onchange="toggleMobileWalletSub(true)" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-[#E6DFD5] bg-cream peer-checked:border-gold peer-checked:bg-gold-tint/60 transition">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center border border-[#EAE2D6] text-base">📱</div>
+                      <div>
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="px-2 py-0.5 rounded-md bg-[#E2136E] text-white text-[10px] font-bold">bKash</span>
+                          <span class="px-2 py-0.5 rounded-md bg-[#F6921E] text-white text-[10px] font-bold">Nagad</span>
+                          <span class="px-2 py-0.5 rounded-md bg-[#8C3494] text-white text-[10px] font-bold">Rocket</span>
+                        </div>
+                        <p class="text-[11px] text-neutral-500 mt-1">Pay with bKash, Nagad or Rocket mobile wallet</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sub-selector for bKash / Nagad / Rocket -->
+                  <div id="mobileWalletOptions" class="hidden mt-3 pt-3 border-t border-[#E6DFD5] grid grid-cols-3 gap-2">
+                    <button type="button" onclick="selectWallet('bKash', this)" class="wallet-pill py-1.5 px-2 rounded-xl border border-[#E2136E] bg-[#E2136E] text-white text-xs font-bold">bKash</button>
+                    <button type="button" onclick="selectWallet('Nagad', this)" class="wallet-pill py-1.5 px-2 rounded-xl border border-[#E2DAD0] bg-white text-charcoal text-xs font-semibold">Nagad</button>
+                    <button type="button" onclick="selectWallet('Rocket', this)" class="wallet-pill py-1.5 px-2 rounded-xl border border-[#E2DAD0] bg-white text-charcoal text-xs font-semibold">Rocket</button>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Terms & Conditions Checkbox -->
+          <div class="pt-2">
+            <label class="flex items-start gap-2.5 cursor-pointer select-none">
+              <input type="checkbox" id="agreeTerms" class="mt-0.5 w-4 h-4 rounded border-neutral-300 text-gold focus:ring-gold accent-[#C5A059]" />
+              <span class="text-xs text-neutral-600 leading-relaxed">
+                I agree to the <button type="button" onclick="openPolicyModal()" class="text-gold-dark font-semibold underline">Terms & Conditions, Refund Policy and Privacy Policy</button>
+              </span>
+            </label>
+          </div>
+
+          <!-- Primary Confirm Order CTA -->
+          <button type="submit"
+            class="w-full py-4 px-6 rounded-2xl bg-charcoal hover:bg-neutral-800 text-white font-bold text-sm tracking-wide shadow-gold-glow flex items-center justify-center gap-2 transition active:scale-[0.98]">
+            <span>Confirm Order (অর্ডার প্রিভিউ দেখুন)</span>
+            <span class="text-gold-light font-extrabold" id="btnSubmitTotal">• ৳779</span>
+            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Female Customer Reviews Section -->
+    <section class="px-4 py-3">
+      <div class="mb-3 flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-gold-dark">Verified Sisterhood</span>
+          <h3 class="font-serif text-2xl font-bold text-charcoal">কাস্টমারদের রিভিউ</h3>
+        </div>
+        <div class="flex items-center gap-1 bg-white px-2.5 py-1 rounded-full border border-[#EAE2D6] text-xs font-bold">
+          <span class="text-amber-500">★</span> 4.9/5
+        </div>
+      </div>
+
+      <div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+        <!-- Review 1 -->
+        <div class="min-w-[260px] bg-white rounded-3xl p-4 shadow-luxe border border-[#EFE9E0] shrink-0">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-gold-tint border border-gold/40 flex items-center justify-center font-serif font-bold text-gold-dark">N</div>
+              <div>
+                <p class="text-xs font-bold text-charcoal">Nusrat Jahan</p>
+                <p class="text-[10px] text-neutral-400">Dhanmondi, Dhaka • Verified</p>
+              </div>
+            </div>
+            <span class="text-amber-400 text-xs">★★★★★</span>
+          </div>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            "Wine Red ar Beige duita nilam 650 kore porlo! 380+ GSM fleece ta eto soft ar cozy, metal zipper er quality dekhei bujha jay premium."
+          </p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="min-w-[260px] bg-white rounded-3xl p-4 shadow-luxe border border-[#EFE9E0] shrink-0">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-gold-tint border border-gold/40 flex items-center justify-center font-serif font-bold text-gold-dark">F</div>
+              <div>
+                <p class="text-xs font-bold text-charcoal">Farhana Akter</p>
+                <p class="text-[10px] text-neutral-400">Uttara, Dhaka • Verified</p>
+              </div>
+            </div>
+            <span class="text-amber-400 text-xs">★★★★★</span>
+          </div>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            "Black hoodie te left chest e amar name monogram DTF print koraisilam. Print finishing ekdom sharp, wash korar por o same ache!"
+          </p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="min-w-[260px] bg-white rounded-3xl p-4 shadow-luxe border border-[#EFE9E0] shrink-0">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-gold-tint border border-gold/40 flex items-center justify-center font-serif font-bold text-gold-dark">S</div>
+              <div>
+                <p class="text-xs font-bold text-charcoal">Sadia Islam</p>
+                <p class="text-[10px] text-neutral-400">Chattogram • Verified</p>
+              </div>
+            </div>
+            <span class="text-amber-400 text-xs">★★★★★</span>
+          </div>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            "2 diner moddhe Chattogram e parcel peye gesi. Navy Blue color ta exactly picture er moto, fitting & oversized drop-shoulder look ta best."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Footer & Logo Section -->
+    <footer class="px-4 pt-6 pb-8 text-center">
+      <div class="bg-white rounded-3xl p-6 shadow-luxe border border-[#EFE9E0]">
+        <img data-asset="logo" src="./img1.png" alt="NORAH LIFESTYLE" onerror="handleImageFallback(this, 'logo')" class="w-24 h-24 mx-auto object-contain mb-2" />
+        <h4 class="font-serif text-2xl font-bold tracking-wider text-charcoal">NORAH LIFESTYLE</h4>
+        <p class="text-[11px] uppercase tracking-[0.2em] text-gold-dark font-semibold mt-0.5">Women's Clothing Brand</p>
+        <p class="text-xs text-neutral-500 mt-3 max-w-xs mx-auto leading-relaxed">
+          380+ GSM ব্রাশড ফ্লিস ফেব্রিক আর কাস্টম DTF প্রিন্টের সাথে প্রতিদিনের শীতে আপনাকে রাখবে স্টাইলিশ ও কম্ফোর্টেবল। সারা বাংলাদেশে ক্যাশ অন ডেলিভারি সুবিধা।
+        </p>
+
+        <div class="flex items-center justify-center gap-2.5 mt-4 text-[11px] text-neutral-600 flex-wrap">
+          <span class="bg-cream px-3 py-1.5 rounded-full border border-[#EAE2D6]">🇧🇩 সারাদেশে হোম ডেলিভারি</span>
+          <span class="bg-cream px-3 py-1.5 rounded-full border border-[#EAE2D6]">✨ সহজ সাইজ এক্সচেঞ্জ</span>
+        </div>
+
+        <div class="mt-5 pt-4 border-t border-[#F0EAE1] flex flex-wrap items-center justify-between gap-2 text-[11px] text-neutral-400">
+          <span>© 2026 NORAH LIFESTYLE</span>
+          <div class="flex items-center gap-3">
+            <!-- Photo & Logo Manager for Local Preview / Override -->
+            <button type="button" onclick="openPhotoManager()" class="inline-flex items-center gap-1 text-neutral-500 hover:text-gold-dark font-medium transition">
+              <span>🖼️ Manage Photos & Logo</span>
+            </button>
+            <!-- Store Owner Integration Settings Trigger -->
+            <button type="button" onclick="openAdminSettings()" class="inline-flex items-center gap-1 text-neutral-500 hover:text-gold-dark font-medium transition">
+              <span>⚙️ Bot & Sheet Setup</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky Bottom Quick Checkout Bar (Mobile App Feel) -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-30 bg-white/95 backdrop-blur-md border-t border-[#E6DFD5] px-4 py-3 flex items-center justify-between shadow-[0_-8px_20px_rgba(0,0,0,0.05)]">
+      <div>
+        <div class="flex items-center gap-1.5">
+          <span class="text-xs text-neutral-500">মোট বিল:</span>
+          <span id="stickyBarTotal" class="text-lg font-extrabold text-charcoal">৳779</span>
+          <span id="stickyBarSavings" class="hidden text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Saved ৳100</span>
+        </div>
+        <p id="stickyBarSummary" class="text-[11px] text-neutral-500 truncate max-w-[200px]">1 Hoodie • অর্ডার করতে ট্যাপ করুন</p>
+      </div>
+      <button type="button" onclick="scrollToCheckout()"
+        class="bg-charcoal hover:bg-neutral-800 text-white text-xs font-bold px-5 py-3 rounded-2xl shadow-gold-glow flex items-center gap-1.5 active:scale-95 transition">
+        <span>অর্ডার করুন</span>
+        <svg class="w-3.5 h-3.5 text-gold-light" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. PRODUCT QUICK-VIEW & DTF CUSTOMIZATION MODAL (BOTTOM SHEET)        -->
+  <!-- ===================================================================== -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-end sm:items-center justify-center animate-fade-in">
+    <div class="bg-white w-full max-w-[480px] max-h-[92vh] rounded-t-3xl sm:rounded-3xl overflow-hidden flex flex-col animate-sheet-up shadow-2xl">
+
+      <!-- Modal Top Header -->
+      <div class="px-4 py-3 border-b border-[#EFE9E0] flex items-center justify-between bg-cream shrink-0">
+        <div class="flex items-center gap-2">
+          <span id="modalColorDot" class="w-3.5 h-3.5 rounded-full border border-black/20"></span>
+          <h3 id="modalTitle" class="font-serif text-xl font-bold text-charcoal">Gray Zipper Hoodie</h3>
+        </div>
+        <button type="button" onclick="closeProductModal()" class="w-8 h-8 rounded-full bg-white border border-[#E5DEC9] flex items-center justify-center text-neutral-600 hover:text-charcoal active:scale-90">
+          ✕
+        </button>
+      </div>
+
+      <!-- Scrollable Modal Body -->
+      <div class="overflow-y-auto p-4 space-y-4 flex-1">
+
+        <!-- 3-Image Toggle Gallery + Live DTF Mockup Canvas -->
+        <div>
+          <div class="relative rounded-2xl overflow-hidden bg-sand border border-[#EAE2D6] aspect-[3/3.8] flex items-center justify-center">
+            <!-- View 0 & 1: Full Model Photo & Texture Zoom -->
+            <img id="modalGalleryImg" src="" alt="Hoodie View" onerror="handleImageFallback(this, activeModalProduct.id)" class="w-full h-full object-cover object-top transition-all duration-300" />
+
+            <!-- View 2 (Index 2): Interactive 4-Position DTF Mockup Stage -->
+            <div id="dtfLiveMockupStage" class="hidden absolute inset-0 bg-cream flex flex-col items-center justify-center p-3">
+              <!-- Realistic Hoodie Silhouette SVG colored dynamically + Overlay Artwork -->
+              <div class="relative w-full h-full flex items-center justify-center">
+                <svg id="hoodieMockupSvg" viewBox="0 0 320 340" class="w-full h-full max-h-[290px] drop-shadow-md">
+                  <!-- Front View Hoodie Path -->
+                  <g id="hoodieFrontGroup">
+                    <!-- Hood -->
+                    <path d="M115,38 C115,16 205,16 205,38 L215,66 L105,66 Z" fill="currentColor" stroke="#00000022" stroke-width="2"/>
+                    <!-- Torso & Sleeves -->
+                    <path d="M105,62 L48,92 L24,225 L56,232 L78,125 L82,300 L238,300 L242,125 L264,232 L296,225 L272,92 L215,62 Z" fill="currentColor" stroke="#00000022" stroke-width="2"/>
+                    <!-- Ribbed Hem & Cuffs -->
+                    <rect x="82" y="286" width="156" height="14" rx="3" fill="#00000018"/>
+                    <rect x="24" y="216" width="32" height="14" rx="3" transform="rotate(11 24 216)" fill="#00000018"/>
+                    <rect x="264" y="222" width="32" height="14" rx="3" transform="rotate(-11 264 222)" fill="#00000018"/>
+                    <!-- Metal Zipper Line -->
+                    <line x1="160" y1="64" x2="160" y2="300" stroke="#D4AF37" stroke-width="3" stroke-dasharray="3,2"/>
+                    <!-- Kangaroo Pockets -->
+                    <path d="M98,215 L154,215 L154,284 L92,284 L92,242 Z" fill="#0000000D" stroke="#0000001A" stroke-width="1.5"/>
+                    <path d="M222,215 L166,215 L166,284 L228,284 L228,242 Z" fill="#0000000D" stroke="#0000001A" stroke-width="1.5"/>
+                    <!-- Drawstrings -->
+                    <line x1="145" y1="66" x2="143" y2="122" stroke="#ffffffaa" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="175" y1="66" x2="177" y2="122" stroke="#ffffffaa" stroke-width="2.5" stroke-linecap="round"/>
+                  </g>
+
+                  <!-- Back View Hoodie Path (Shown when position 4: Back Side Middle is selected) -->
+                  <g id="hoodieBackGroup" class="hidden">
+                    <path d="M112,32 C112,12 208,12 208,32 L216,66 L104,66 Z" fill="currentColor" stroke="#00000022" stroke-width="2"/>
+                    <path d="M104,62 L48,92 L24,225 L56,232 L78,125 L82,300 L238,300 L242,125 L264,232 L296,225 L272,92 L216,62 Z" fill="currentColor" stroke="#00000022" stroke-width="2"/>
+                    <rect x="82" y="286" width="156" height="14" rx="3" fill="#00000018"/>
+                    <text x="160" y="50" text-anchor="middle" fill="#ffffff88" font-size="9" font-family="sans-serif" font-weight="bold">BACK VIEW</text>
+                  </g>
+                </svg>
+
+                <!-- Dynamic Transparent PNG Artwork Overlay positioned accurately -->
+                <div id="dtfArtworkOverlayWrapper" class="absolute pointer-events-none transition-all duration-300 flex items-center justify-center"
+                     style="top: 33%; left: 57%; width: 46px; height: 46px;">
+                  <img id="dtfArtworkOverlayImg" src="" alt="DTF Preview" class="max-w-full max-h-full object-contain drop-shadow" />
+                </div>
+
+                <!-- Position Name Badge on Mockup -->
+                <div class="absolute bottom-2 left-1/2 -translate-x-1/2 bg-charcoal/90 text-white text-[11px] font-semibold px-3 py-1 rounded-full whitespace-nowrap shadow">
+                  Placement: <span id="mockupPositionLabel" class="text-gold-light">Left Chest Crest</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- View Label Pill -->
+            <span id="galleryViewBadge" class="absolute top-2.5 left-2.5 bg-black/65 backdrop-blur-xs text-white text-[10px] font-semibold px-2.5 py-1 rounded-full">
+              1/3 • Full Look
+            </span>
+          </div>
+
+          <!-- 3-Image Toggle Buttons -->
+          <div class="grid grid-cols-3 gap-2 mt-2.5">
+            <button type="button" onclick="setModalImageTab(0)" id="imgTab0"
+              class="img-tab-btn py-2 px-2 rounded-xl border-2 border-gold bg-gold-tint text-[11px] font-bold text-charcoal flex items-center justify-center gap-1.5 transition">
+              <span>📸</span> Model View
+            </button>
+            <button type="button" onclick="setModalImageTab(1)" id="imgTab1"
+              class="img-tab-btn py-2 px-2 rounded-xl border border-[#E5DEC9] bg-white text-[11px] font-semibold text-neutral-600 flex items-center justify-center gap-1.5 transition">
+              <span>🔍</span> Fleece & Zip
+            </button>
+            <button type="button" onclick="setModalImageTab(2)" id="imgTab2"
+              class="img-tab-btn py-2 px-2 rounded-xl border border-[#E5DEC9] bg-white text-[11px] font-semibold text-neutral-600 flex items-center justify-center gap-1.5 transition">
+              <span>🎨</span> DTF Preview
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Description Box -->
+        <div class="bg-cream rounded-2xl p-3 border border-[#EAE2D6] text-xs text-neutral-700 space-y-1">
+          <p>• <strong>Material:</strong> Fleece one side brush (GSM 380+)</p>
+          <p>• <strong>Zipper:</strong> Metal (Smooth & Rust-free)</p>
+          <p>• <strong>Features:</strong> Large hood, Pocket and Drawstring Attached</p>
+        </div>
+
+        <!-- Size Selector + Inline Size Chart Toggle -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <label class="text-xs font-bold text-charcoal">Select Size <span class="text-red-500">*</span></label>
+            <button type="button" onclick="toggleModalSizeChart()" class="text-[11px] font-semibold text-gold-dark underline">
+              📏 View Size Chart (Inches)
+            </button>
+          </div>
+
+          <!-- Collapsible Size Chart inside Modal -->
+          <div id="modalSizeChartBox" class="hidden mb-2.5 bg-gold-tint/70 border border-gold/30 rounded-2xl p-2.5 text-[11px] text-neutral-700 space-y-1">
+            <p>▪️ <strong>S</strong> — Chest: 40" | Length: 26" | Sleeve: 22"</p>
+            <p>▪️ <strong>M</strong> — Chest: 42" | Length: 27" | Sleeve: 23"</p>
+            <p>▪️ <strong>L</strong> — Chest: 44" | Length: 28" | Sleeve: 24"</p>
+            <p>▪️ <strong>XL</strong> — Chest: 46" | Length: 29" | Sleeve: 25"</p>
+            <p>▪️ <strong>2XL</strong> — Chest: 48" | Length: 30" | Sleeve: 26"</p>
+          </div>
+
+          <div class="grid grid-cols-5 gap-2" id="modalSizeButtons">
+            <button type="button" onclick="selectModalSize('S')" data-size="S" class="size-btn py-2.5 rounded-xl border border-[#E2DAD0] bg-white text-xs font-bold text-charcoal">S</button>
+            <button type="button" onclick="selectModalSize('M')" data-size="M" class="size-btn py-2.5 rounded-xl border-2 border-gold bg-gold-tint text-xs font-bold text-charcoal">M</button>
+            <button type="button" onclick="selectModalSize('L')" data-size="L" class="size-btn py-2.5 rounded-xl border border-[#E2DAD0] bg-white text-xs font-bold text-charcoal">L</button>
+            <button type="button" onclick="selectModalSize('XL')" data-size="XL" class="size-btn py-2.5 rounded-xl border border-[#E2DAD0] bg-white text-xs font-bold text-charcoal">XL</button>
+            <button type="button" onclick="selectModalSize('XXL')" data-size="XXL" class="size-btn py-2.5 rounded-xl border border-[#E2DAD0] bg-white text-xs font-bold text-charcoal">XXL</button>
+          </div>
+        </div>
+
+        <!-- Quantity Selector with Live Combo Savings Display -->
+        <div class="bg-cream rounded-2xl p-3 border border-[#EAE2D6] flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-charcoal block">কয়টি নিবেন (Quantity)</span>
+            <span id="modalPriceHint" class="text-[11px] text-neutral-500">১ পিস = ৳699 (২+ পিস = ৳650 করে)</span>
+          </div>
+          <div class="flex items-center gap-3 bg-white px-2.5 py-1.5 rounded-xl border border-[#E2DAD0]">
+            <button type="button" onclick="changeModalQty(-1)" class="w-7 h-7 rounded-lg bg-cream font-bold text-charcoal active:scale-90">−</button>
+            <span id="modalQtyDisplay" class="text-sm font-extrabold w-5 text-center">1</span>
+            <button type="button" onclick="changeModalQty(1)" class="w-7 h-7 rounded-lg bg-charcoal text-white font-bold active:scale-90">+</button>
+          </div>
+        </div>
+
+        <!-- DTF Print Add-on Checkbox (+200 Tk) -->
+        <div class="rounded-2xl border-2 border-[#E6DFD5] bg-white p-3.5 transition" id="dtfAddonCard">
+          <label class="flex items-center justify-between cursor-pointer select-none">
+            <div class="flex items-center gap-2.5">
+              <input type="checkbox" id="dtfCheckbox" onchange="toggleDtfAddon()" class="w-5 h-5 rounded accent-[#C5A059] cursor-pointer" />
+              <div>
+                <span class="text-xs font-bold text-charcoal block">কাস্টম DTF প্রিন্ট যোগ করুন (+৳200)</span>
+                <span class="text-[11px] text-neutral-500">ছবি অ্যাটাচ করুন — অটোমেটিক ব্যাকগ্রাউন্ড রিমুভ হয়ে PNG হবে</span>
+              </div>
+            </div>
+            <span class="text-xs font-extrabold text-gold-dark bg-gold-tint px-2.5 py-1 rounded-full border border-gold/30">+৳200</span>
+          </label>
+
+          <!-- Expanded DTF Uploader, Background Remover & 4-Position Slider -->
+          <div id="dtfWorkspace" class="hidden mt-3.5 pt-3.5 border-t border-[#EFE9E0] space-y-3.5">
+
+            <!-- Image File Upload Input -->
+            <div>
+              <label class="block text-xs font-bold text-charcoal mb-1.5">১. প্রিন্টের জন্য ছবি অ্যাটাচ করুন (Image Attached)</label>
+              <label class="flex flex-col items-center justify-center w-full p-3 border-2 border-dashed border-gold/60 rounded-2xl bg-gold-tint/40 hover:bg-gold-tint cursor-pointer transition">
+                <span class="text-xs font-semibold text-charcoal">📁 ছবি সিলেক্ট করতে ট্যাপ করুন (JPG, PNG, WebP)</span>
+                <span class="text-[10px] text-neutral-500 mt-0.5">ছবির ব্যাকগ্রাউন্ড অটোমেটিক রিমুভ হয়ে ট্রান্সপারেন্ট PNG তৈরি হবে</span>
+                <input type="file" id="dtfFileInput" accept="image/*" onchange="handleDtfFileUpload(event)" class="hidden" />
+              </label>
+            </div>
+
+            <!-- Transparent PNG Preview & Background Remover Controls -->
+            <div id="bgRemoverResultBox" class="bg-cream rounded-2xl p-3 border border-[#E5DEC9]">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[11px] font-bold text-charcoal">✨ Auto Background-Removed PNG</span>
+                <button type="button" onclick="downloadProcessedPng()" class="text-[10px] font-bold bg-charcoal text-gold-light px-2.5 py-1 rounded-full hover:bg-neutral-800">
+                  ⬇ Save PNG
+                </button>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-16 h-16 rounded-xl transparency-grid border border-[#DCD4C8] flex items-center justify-center p-1 shrink-0 overflow-hidden">
+                  <img id="processedPngThumb" src="" alt="Transparent PNG" class="max-w-full max-h-full object-contain" />
+                </div>
+                <div class="flex-1">
+                  <div class="flex justify-between text-[10px] font-semibold text-neutral-600 mb-1">
+                    <span>BG Removal Sensitivity</span>
+                    <span id="bgToleranceVal">38</span>
+                  </div>
+                  <input type="range" id="bgToleranceSlider" min="5" max="95" value="38" oninput="reprocessBgRemoval()" class="w-full h-1.5 bg-neutral-200 rounded-lg cursor-pointer" />
+                  <p class="text-[10px] text-neutral-500 mt-1">Slide to fine-tune clean transparent PNG edges.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4-Position Interactive Slider & Named Placement Selector -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label class="text-xs font-bold text-charcoal">২. স্লাইড করে ৪টি পজিশন প্রিভিউ দেখে কনফার্ম করুন</label>
+                <span class="text-[10px] font-semibold text-gold-dark" id="dtfPosCounter">1 / 4</span>
+              </div>
+
+              <!-- Horizontal Touch/Click Slider of 4 Named Positions -->
+              <div id="dtfPositionSlider" class="flex gap-2.5 overflow-x-auto no-scrollbar pb-1.5 snap-x">
+                <!-- Populated by JS with 4 named positions -->
+              </div>
+
+              <div class="mt-2 bg-gold-tint border border-gold/40 rounded-xl px-3 py-2 flex items-center justify-between text-xs">
+                <span class="text-neutral-600">কনফার্ম করা পজিশন:</span>
+                <strong id="selectedDtfPositionName" class="text-charcoal">Left Chest Crest (Chest Left Side)</strong>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Modal Sticky Bottom Action -->
+      <div class="p-4 border-t border-[#EFE9E0] bg-cream shrink-0">
+        <button type="button" onclick="confirmAddItemToCart()"
+          class="w-full py-3.5 px-5 rounded-2xl bg-charcoal hover:bg-neutral-800 text-white font-bold text-sm shadow-gold-glow flex items-center justify-between transition active:scale-[0.98]">
+          <span>Confirm & ব্যাগে যোগ করুন</span>
+          <span id="modalItemLivePrice" class="text-gold-light font-extrabold">৳699</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3. FINAL ORDER SUMMARY PREVIEW MODAL                                  -->
+  <!-- ===================================================================== -->
+  <div id="orderPreviewModal" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-xs flex items-end sm:items-center justify-center animate-fade-in">
+    <div class="bg-white w-full max-w-[480px] max-h-[90vh] rounded-t-3xl sm:rounded-3xl overflow-hidden flex flex-col animate-sheet-up shadow-2xl">
+      <div class="px-4 py-3.5 bg-cream border-b border-[#EFE9E0] flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-gold-dark">Final Verification</span>
+          <h3 class="font-serif text-xl font-bold text-charcoal">অর্ডার ডিটেইলস প্রিভিউ (Order Summary)</h3>
+        </div>
+        <button type="button" onclick="closeOrderPreviewModal()" class="w-8 h-8 rounded-full bg-white border border-[#E5DEC9] flex items-center justify-center text-neutral-600">✕</button>
+      </div>
+
+      <div id="orderPreviewContent" class="p-4 overflow-y-auto space-y-3.5 text-xs flex-1">
+        <!-- Populated dynamically with customer & cart summary -->
+      </div>
+
+      <div class="p-4 bg-cream border-t border-[#EFE9E0] flex gap-2.5">
+        <button type="button" onclick="closeOrderPreviewModal()"
+          class="py-3.5 px-4 rounded-2xl border border-[#DCD4C8] bg-white text-charcoal font-bold text-xs active:scale-95 transition">
+          ← Edit Order
+        </button>
+        <button type="button" id="finalPlaceOrderBtn" onclick="submitOrderToTelegramAndSheet()"
+          class="flex-1 py-3.5 px-5 rounded-2xl bg-charcoal hover:bg-neutral-800 text-white font-bold text-xs shadow-gold-glow flex items-center justify-center gap-2 active:scale-95 transition">
+          <span>Place Final Order</span>
+          <span>✓</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 4. ORDER CONFIRMED RECEIPT MODAL                                      -->
+  <!-- ===================================================================== -->
+  <div id="orderSuccessModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 animate-fade-in">
+    <div class="bg-white w-full max-w-[420px] rounded-3xl p-6 text-center shadow-2xl border border-gold/40 space-y-4">
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center text-3xl shadow-inner">
+        ✓
+      </div>
+      <div>
+        <span id="successOrderIdBadge" class="inline-block bg-gold-tint text-gold-dark border border-gold/30 text-[11px] font-bold px-3 py-1 rounded-full mb-1.5">
+          Order ID: #NL-84920
+        </span>
+        <h3 class="font-serif text-2xl font-bold text-charcoal">অর্ডার কনফার্ম হয়েছে!</h3>
+        <p class="text-xs text-neutral-600 mt-1.5 leading-relaxed">
+          ধন্যবাদ <strong>NORAH LIFESTYLE</strong> থেকে অর্ডার করার জন্য! আমাদের টিম শীঘ্রই কল করে কনফার্ম করবে। <strong>Delivery within 2-3 Days.</strong>
+        </p>
+      </div>
+
+      <div id="successPngDownloadArea" class="hidden bg-cream p-3 rounded-2xl border border-[#EAE2D6] text-xs">
+        <p class="font-semibold text-charcoal mb-2">আপনার কাস্টম DTF Print Transparent PNG ফাইল:</p>
+        <button type="button" onclick="downloadProcessedPng()" class="w-full py-2.5 px-4 rounded-xl bg-gold text-white font-bold text-xs shadow-xs">
+          ⬇ Download Background-Removed PNG
+        </button>
+      </div>
+
+      <button type="button" onclick="closeSuccessModal()" class="w-full py-3.5 rounded-2xl bg-charcoal text-white font-bold text-xs">
+        Continue Shopping
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 5. STORE OWNER INTEGRATION MODAL (TELEGRAM BOT + GOOGLE SHEET)        -->
+  <!-- ===================================================================== -->
+  <div id="adminSettingsModal" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-xs flex items-center justify-center p-4 animate-fade-in">
+    <div class="bg-white w-full max-w-[440px] rounded-3xl p-5 shadow-2xl border border-[#EAE2D6] space-y-3.5 text-xs">
+      <div class="flex items-center justify-between border-b border-[#EFE9E0] pb-3">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-gold-dark">Store Owner Automation</span>
+          <h3 class="font-serif text-xl font-bold text-charcoal">Telegram Bot & Google Sheet</h3>
+        </div>
+        <button type="button" onclick="closeAdminSettings()" class="w-8 h-8 rounded-full bg-cream text-neutral-600">✕</button>
+      </div>
+
+      <p class="text-neutral-600 leading-relaxed">
+        নতুন অর্ডার ও কাস্টম DTF PNG ফাইল সরাসরি আপনার <strong>Telegram Group</strong> এবং <strong>Google Sheet</strong>-এ পেতে নিচের তথ্যগুলো সেভ করুন:
+      </p>
+
+      <div class="space-y-2.5">
+        <div>
+          <label class="block font-bold text-charcoal mb-1">Telegram Bot Token (from @BotFather)</label>
+          <input type="text" id="cfgTgToken" placeholder="e.g. 7123456789:AAHxxxxxxxxxxxxxxxxxxxx"
+            class="w-full px-3 py-2.5 rounded-xl bg-cream border border-[#E2DAD0] text-xs" />
+        </div>
+        <div>
+          <label class="block font-bold text-charcoal mb-1">Telegram Group Chat ID (starts with -100...)</label>
+          <input type="text" id="cfgTgChatId" placeholder="e.g. -1001987654321"
+            class="w-full px-3 py-2.5 rounded-xl bg-cream border border-[#E2DAD0] text-xs" />
+        </div>
+        <div>
+          <label class="block font-bold text-charcoal mb-1">Google Sheets Apps Script Web App URL (Optional)</label>
+          <input type="url" id="cfgSheetUrl" placeholder="https://script.google.com/macros/s/.../exec"
+            class="w-full px-3 py-2.5 rounded-xl bg-cream border border-[#E2DAD0] text-xs" />
+        </div>
+      </div>
+
+      <div class="flex gap-2 pt-2">
+        <button type="button" onclick="testTelegramConnection()" class="py-2.5 px-3.5 rounded-xl border border-gold bg-gold-tint text-gold-dark font-bold">
+          Test Bot
+        </button>
+        <button type="button" onclick="saveAdminSettings()" class="flex-1 py-2.5 px-4 rounded-xl bg-charcoal text-white font-bold">
+          Save Settings
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 6. PHOTO MANAGER, POLICY & TOAST MODALS                               -->
+  <!-- ===================================================================== -->
+  <div id="photoManagerModal" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-[440px] rounded-3xl p-5 shadow-2xl border border-[#EAE2D6] max-h-[90vh] overflow-y-auto space-y-3 text-xs">
+      <div class="flex items-center justify-between border-b border-[#EFE9E0] pb-3">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-gold-dark">Brand & Product Media</span>
+          <h3 class="font-serif text-xl font-bold text-charcoal">Manage Logo & 6 Hoodie Photos</h3>
+        </div>
+        <button type="button" onclick="closePhotoManager()" class="w-8 h-8 rounded-full bg-cream text-neutral-600">✕</button>
+      </div>
+
+      <p class="text-neutral-600 leading-relaxed">
+        Vercel/GitHub-এ ডিপ্লয় করলে ফোল্ডারের <code class="bg-cream px-1.5 py-0.5 rounded">img1.png</code> – <code class="bg-cream px-1.5 py-0.5 rounded">img7.jpg</code> (অথবা <code class="bg-cream px-1.5 py-0.5 rounded">img1_2.png</code> – <code class="bg-cream px-1.5 py-0.5 rounded">img7_2.jpg</code>) অটোমেটিক লোড হবে। লাইভ প্রিভিউতে দেখতে নিচ থেকে আপলোড করতে পারেন:
+      </p>
+
+      <div id="photoManagerList" class="space-y-2.5">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <div class="flex gap-2 pt-2">
+        <button type="button" onclick="resetCustomPhotos()" class="py-2.5 px-3.5 rounded-xl border border-[#E2DAD0] bg-cream font-bold text-neutral-700">
+          Reset Default Files
+        </button>
+        <button type="button" onclick="closePhotoManager()" class="flex-1 py-2.5 rounded-xl bg-charcoal text-white font-bold">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="policyModal" class="fixed inset-0 z-50 hidden bg-black/60 flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-[420px] rounded-3xl p-5 shadow-2xl space-y-3 text-xs">
+      <div class="flex items-center justify-between border-b pb-2">
+        <h3 class="font-serif text-xl font-bold">NORAH LIFESTYLE Policies</h3>
+        <button type="button" onclick="document.getElementById('policyModal').classList.add('hidden')" class="w-7 h-7 rounded-full bg-cream">✕</button>
+      </div>
+      <p><strong>Delivery Policy:</strong> Inside Dhaka ৳80, Outside Dhaka ৳150. Delivery within 2–3 days after order confirmation.</p>
+      <p><strong>Exchange & Refund Policy:</strong> Size exchange available within 48 hours of delivery if tags are intact. Custom DTF printed hoodies are non-refundable unless damaged upon arrival.</p>
+      <p><strong>Privacy Policy:</strong> Your phone number, address, and custom DTF artwork are used solely for fulfilling your NORAH LIFESTYLE order.</p>
+      <button type="button" onclick="document.getElementById('policyModal').classList.add('hidden')" class="w-full py-2.5 rounded-xl bg-charcoal text-white font-bold">Got It</button>
+    </div>
+  </div>
+
+  <!-- Custom Non-blocking Toast Message Box -->
+  <div id="toastBox" class="fixed top-16 left-1/2 -translate-x-1/2 z-[60] hidden max-w-[90vw] bg-charcoal text-white text-xs font-semibold px-4 py-3 rounded-2xl shadow-xl border border-gold/40 flex items-center gap-2">
+    <span class="text-gold-light">✦</span>
+    <span id="toastText">Notification</span>
+  </div>
+
+  <!-- Hidden Canvas for Background Removal PNG Processing -->
+  <canvas id="bgRemovalCanvas" class="hidden"></canvas>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT APPLICATION LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    // Custom stored media overrides (supports local preview or replacing any of the 7 uploaded images)
+    const customAssets = JSON.parse(localStorage.getItem('norah_custom_assets') || '{}');
+
+    // Multi-path candidate list for reliable rendering across local preview, GitHub Pages, and Vercel
+    const assetCandidatePaths = {
+      logo: ['./img1.png', 'img1.png', './img1_2.png', 'img1_2.png'],
+      gray: ['./img2.jpg', 'img2.jpg', './img2_2.jpg', 'img2_2.jpg'],
+      beige: ['./img3.jpg', 'img3.jpg', './img3_2.jpg', 'img3_2.jpg'],
+      navy: ['./img4.jpg', 'img4.jpg', './img4_2.jpg', 'img4_2.jpg'],
+      wine: ['./img5.jpg', 'img5.jpg', './img5_2.jpg', 'img5_2.jpg'],
+      brown: ['./img6.jpg', 'img6.jpg', './img6_2.jpg', 'img6_2.jpg'],
+      black: ['./img7.jpg', 'img7.jpg', './img7_2.jpg', 'img7_2.jpg']
+    };
+
+    // Crisp luxury SVG data-URI fallback if local files aren't mounted in sandbox
+    function generateStyledFallbackSvg(assetKey) {
+      if (assetKey === 'logo') {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="24" fill="#FAF8F5"/><circle cx="60" cy="54" r="36" fill="none" stroke="#C5A059" stroke-width="2.5"/><text x="60" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="bold" fill="#C5A059">N</text><text x="60" y="106" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" letter-spacing="3" fill="#1A1A1A">NORAH</text></svg>`;
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      }
+      const prod = products.find(p => p.id === assetKey) || { name: 'Hoodie', swatch: '#C5A059' };
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FAF8F5"/><stop offset="100%" stop-color="#EFE9E0"/></linearGradient></defs><rect width="300" height="380" fill="url(#bg)"/><path d="M110,72 C110,48 190,48 190,72 L198,98 L102,98 Z" fill="${prod.swatch}"/><path d="M102,94 L46,124 L24,252 L54,258 L76,156 L80,322 L220,322 L224,156 L246,258 L276,252 L254,124 L198,94 Z" fill="${prod.swatch}"/><line x1="150" y1="96" x2="150" y2="322" stroke="#D4AF37" stroke-width="3" stroke-dasharray="4,3"/><text x="150" y="354" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#1A1A1A">${prod.name} Zipper Hoodie</text></svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    // Progressive image fallback handler
+    function handleImageFallback(imgEl, assetKey) {
+      const candidates = assetCandidatePaths[assetKey] || [];
+      const currentStep = parseInt(imgEl.dataset.fallbackStep || '0', 10);
+      if (currentStep < candidates.length - 1) {
+        const nextStep = currentStep + 1;
+        imgEl.dataset.fallbackStep = String(nextStep);
+        imgEl.src = candidates[nextStep];
+      } else {
+        imgEl.onerror = null;
+        imgEl.src = generateStyledFallbackSvg(assetKey);
+      }
+    }
+
+    function getBrandLogoSrc() {
+      return customAssets['logo'] || assetCandidatePaths.logo[0];
+    }
+
+    // 1. PRODUCT CATALOG (Exact 6 Uploaded Colors & Filenames)
+    const products = [
+      {
+        id: 'gray',
+        name: 'Gray',
+        fullName: 'Heather Gray Zipper Hoodie',
+        defaultImage: './img2.jpg',
+        get image() { return customAssets[this.id] || this.defaultImage; },
+        swatch: '#A7AAB0',
+        fabricNote: 'Soft Heather Melange 380+ GSM Brush Fleece'
+      },
+      {
+        id: 'beige',
+        name: 'Beige',
+        fullName: 'Cream Beige Zipper Hoodie',
+        defaultImage: './img3.jpg',
+        get image() { return customAssets[this.id] || this.defaultImage; },
+        swatch: '#EAE0D0',
+        fabricNote: 'Warm Ivory Cream 380+ GSM Brush Fleece'
+      },
+      {
+        id: 'navy',
+        name: 'Navy Blue',
+        fullName: 'Midnight Navy Blue Zipper Hoodie',
+        defaultImage: './img4.jpg',
+        get image() { return customAssets[this.id] || this.defaultImage; },
+        swatch: '#1E2A44',
+        fabricNote: 'Deep Midnight Navy 380+ GSM Brush Fleece'
+      },
+      {
+        id: 'wine',
+        name: 'Wine Red',
+        fullName: 'Royal Wine Red Zipper Hoodie',
+        defaultImage: './img5.jpg',
+        get image() { return customAssets[this.id] || this.defaultImage; },
+        swatch: '#631D2B',
+        fabricNote: 'Rich Burgundy Wine 380+ GSM Brush Fleece'
+      },
+      {
+        id: 'brown',
+        name: 'Brown',
+        fullName: 'Espresso Brown Zipper Hoodie',
+        defaultImage: './img6.jpg',
+        get image() { return customAssets[this.id] || this.defaultImage; },
+        swatch: '#462F24',
+        fabricNote: 'Warm Cocoa Espresso 380+ GSM Brush Fleece'
+      },
+      {
+        id: 'black',
+        name: 'Black',
+        fullName: 'Jet Black Zipper Hoodie',
+        defaultImage: './img7.jpg',
+        get image() { return customAssets[this.id] || this.defaultImage; },
+        swatch: '#19191B',
+        fabricNote: 'Classic Obsidian Black 380+ GSM Brush Fleece'
+      }
+    ];
+
+    // 2. 4 NAMED DTF PRINT POSITIONS (Exact 4 placements requested)
+    const dtfPositions = [
+      {
+        id: 'chest-left',
+        name: 'Left Chest Crest',
+        subtitle: 'Chest Left Side',
+        view: 'front',
+        // Positioned on wearer's left chest (viewer's right side of front hoodie)
+        style: 'top: 33%; left: 57%; width: 44px; height: 44px;'
+      },
+      {
+        id: 'bottom-right',
+        name: 'Lower Right Hem',
+        subtitle: 'Bottom Right Side',
+        view: 'front',
+        // Positioned on wearer's bottom right pocket/hem (viewer's left lower front)
+        style: 'top: 66%; left: 32%; width: 46px; height: 46px;'
+      },
+      {
+        id: 'bottom-left',
+        name: 'Lower Left Hem',
+        subtitle: 'Bottom Left Side',
+        view: 'front',
+        // Positioned on wearer's bottom left pocket/hem (viewer's right lower front)
+        style: 'top: 66%; left: 57%; width: 46px; height: 46px;'
+      },
+      {
+        id: 'back-middle',
+        name: 'Full Back Center',
+        subtitle: 'Back Side Middle',
+        view: 'back',
+        // Centered large print on the back of the hoodie
+        style: 'top: 34%; left: 40%; width: 88px; height: 88px;'
+      }
+    ];
+
+    // 3. APPLICATION STATE
+    let cart = [
+      {
+        uid: Date.now(),
+        productId: 'beige',
+        size: 'M',
+        qty: 1,
+        hasDtf: false,
+        dtfPosition: dtfPositions[0],
+        dtfPngDataUrl: null
+      }
+    ];
+
+    let activeModalProduct = products[0];
+    let modalSelectedSize = 'M';
+    let modalQty = 1;
+    let modalHasDtf = false;
+    let modalDtfPosIndex = 0;
+    let rawUploadedImageObj = null;
+    let processedTransparentPngUrl = null;
+    let fbtProduct = products[3]; // Random complementary hoodie
+    let selectedMobileWallet = 'bKash';
+
+    // Generate default luxury monogram sample PNG so user sees live DTF preview immediately even before uploading
+    function createDefaultSampleMonogram() {
+      const c = document.createElement('canvas');
+      c.width = 240;
+      c.height = 240;
+      const ctx = c.getContext('2d');
+      ctx.clearRect(0, 0, 240, 240);
+      ctx.strokeStyle = '#C5A059';
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      ctx.arc(120, 120, 96, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.fillStyle = '#C5A059';
+      ctx.font = 'bold 88px Georgia, serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('NL', 120, 114);
+
+      ctx.font = 'bold 18px sans-serif';
+      ctx.fillText('NORAH', 120, 168);
+      processedTransparentPngUrl = c.toDataURL('image/png');
+    }
+
+    // 4. INITIALIZATION
+    window.addEventListener('DOMContentLoaded', () => {
+      applyBrandLogoSrc();
+      createDefaultSampleMonogram();
+      renderProductGrid();
+      shuffleFrequentlyBought(false);
+      renderDtfPositionCards();
+      renderCartAndBill();
+      loadAdminSettingsToInputs();
+    });
+
+    function applyBrandLogoSrc() {
+      const logoUrl = getBrandLogoSrc();
+      document.querySelectorAll('[data-asset="logo"]').forEach(img => {
+        img.src = logoUrl;
+      });
+    }
+
+    // Photo & Logo Manager functions
+    function openPhotoManager() {
+      const list = document.getElementById('photoManagerList');
+      const items = [
+        { key: 'logo', label: 'NORAH LIFESTYLE Logo (img1.png)', src: getBrandLogoSrc() },
+        ...products.map(p => ({ key: p.id, label: `${p.name} Hoodie (${p.defaultImage.replace('./', '')})`, src: p.image }))
+      ];
+
+      list.innerHTML = items.map(item => `
+        <div class="flex items-center justify-between gap-3 bg-cream p-2.5 rounded-2xl border border-[#EAE2D6]">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <img src="${item.src}" onerror="handleImageFallback(this, '${item.key}')" class="w-11 h-11 rounded-xl object-cover object-top bg-white border border-[#DFD7CA] shrink-0" />
+            <span class="font-bold text-charcoal truncate">${item.label}</span>
+          </div>
+          <label class="px-3 py-1.5 rounded-xl bg-charcoal text-gold-light font-bold text-[11px] cursor-pointer shrink-0">
+            Upload
+            <input type="file" accept="image/*" onchange="handleAssetReplace('${item.key}', event)" class="hidden" />
+          </label>
+        </div>
+      `).join('');
+
+      document.getElementById('photoManagerModal').classList.remove('hidden');
+    }
+
+    function closePhotoManager() {
+      document.getElementById('photoManagerModal').classList.add('hidden');
+    }
+
+    function handleAssetReplace(key, event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        customAssets[key] = e.target.result;
+        try {
+          localStorage.setItem('norah_custom_assets', JSON.stringify(customAssets));
+        } catch (err) {
+          console.warn('Storage limit reached for large image:', err);
+        }
+        applyBrandLogoSrc();
+        renderProductGrid();
+        shuffleFrequentlyBought(false);
+        renderCartAndBill();
+        openPhotoManager();
+        showToast('ছবি ও লোগো আপডেট হয়েছে!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetCustomPhotos() {
+      localStorage.removeItem('norah_custom_assets');
+      Object.keys(customAssets).forEach(k => delete customAssets[k]);
+      applyBrandLogoSrc();
+      renderProductGrid();
+      shuffleFrequentlyBought(false);
+      renderCartAndBill();
+      openPhotoManager();
+      showToast('ডিফল্ট ছবি রিস্টোর করা হয়েছে!');
+    }
+
+    function scrollToCheckout() {
+      document.getElementById('checkoutSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // 5. RENDER 6-COLOR PRODUCT GRID
+    function renderProductGrid() {
+      const grid = document.getElementById('productGrid');
+      grid.innerHTML = products.map(p => `
+        <div onclick="openProductModal('${p.id}')"
+          class="group bg-white rounded-3xl overflow-hidden shadow-luxe border border-[#EFE9E0] hover:border-gold transition cursor-pointer flex flex-col active:scale-[0.98]">
+          <div class="relative aspect-[3/4] bg-sand overflow-hidden">
+            <img src="${p.image}" alt="${p.name} Zipper Hoodie"
+              onerror="handleImageFallback(this, '${p.id}')"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-2.5 left-2.5 bg-white/90 backdrop-blur-xs text-charcoal text-[10px] font-bold px-2.5 py-1 rounded-full shadow-xs flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full border border-black/20" style="background:${p.swatch}"></span>
+              ${p.name}
+            </span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col justify-between">
+            <div>
+              <h4 class="font-serif text-lg font-bold text-charcoal leading-tight">${p.name} Hoodie</h4>
+              <p class="text-[10px] text-neutral-500 mt-0.5">380+ GSM • Metal Zip</p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-[#F3EDE4] flex items-center justify-between">
+              <div>
+                <span class="text-sm font-extrabold text-charcoal">৳699</span>
+                <span class="block text-[9px] font-semibold text-gold-dark">2+ pcs: ৳650/pc</span>
+              </div>
+              <span class="bg-charcoal group-hover:bg-gold text-white text-[10px] font-bold px-2.5 py-1.5 rounded-xl transition">
+                Select
+              </span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // 6. FREQUENTLY BOUGHT TOGETHER (RANDOM COLOR SUGGESTION)
+    function shuffleFrequentlyBought(notify = true) {
+      const currentMainId = cart.length ? cart[0].productId : '';
+      const candidates = products.filter(p => p.id !== currentMainId);
+      const pick = candidates[Math.floor(Math.random() * candidates.length)] || products[0];
+      fbtProduct = pick;
+
+      const fbtCard = document.getElementById('fbtCard');
+      fbtCard.innerHTML = `
+        <img src="${pick.image}" alt="${pick.name}" onerror="handleImageFallback(this, '${pick.id}')" class="w-16 h-20 rounded-xl object-cover object-top shrink-0 border border-[#EAE2D6]" />
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full" style="background:${pick.swatch}"></span>
+            <h4 class="font-serif text-base font-bold text-charcoal truncate">${pick.name} Zipper Hoodie</h4>
+          </div>
+          <p class="text-[11px] text-neutral-500 mt-0.5">একসাথে নিলে সব হুডি <strong class="text-emerald-700">৳650/পিস</strong> পরবে!</p>
+          <div class="mt-2 flex items-center justify-between gap-2">
+            <div class="flex items-baseline gap-1">
+              <span class="text-sm font-extrabold text-charcoal">৳650</span>
+              <span class="text-[10px] text-neutral-400 line-through">৳699</span>
+            </div>
+            <button type="button" onclick="quickAddFbt('${pick.id}')"
+              class="bg-charcoal hover:bg-gold text-white text-[11px] font-bold px-3 py-1.5 rounded-xl transition active:scale-95">
+              + Combo যোগ করুন
+            </button>
+          </div>
+        </div>
+      `;
+      if (notify) showToast(`${pick.name} Hoodie সাজেশন দেখানো হচ্ছে!`);
+    }
+
+    function quickAddFbt(productId) {
+      const existing = cart.find(item => item.productId === productId && item.size === 'M' && !item.hasDtf);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          uid: Date.now(),
+          productId,
+          size: 'M',
+          qty: 1,
+          hasDtf: false,
+          dtfPosition: dtfPositions[0],
+          dtfPngDataUrl: null
+        });
+      }
+      renderCartAndBill();
+      showToast('Combo added! ৳50/pc discount unlocked.');
+    }
+
+    // 7. PRODUCT QUICK-VIEW & CUSTOMIZATION MODAL
+    function openProductModal(productId) {
+      activeModalProduct = products.find(p => p.id === productId) || products[0];
+      modalSelectedSize = 'M';
+      modalQty = 1;
+      modalHasDtf = false;
+      modalDtfPosIndex = 0;
+
+      document.getElementById('modalTitle').textContent = `${activeModalProduct.name} Zipper Hoodie`;
+      document.getElementById('modalColorDot').style.backgroundColor = activeModalProduct.swatch;
+      document.getElementById('hoodieMockupSvg').style.color = activeModalProduct.swatch;
+
+      // Reset checkboxes & size UI
+      document.getElementById('dtfCheckbox').checked = false;
+      document.getElementById('dtfWorkspace').classList.add('hidden');
+      document.getElementById('dtfAddonCard').classList.remove('border-gold', 'bg-gold-tint/20');
+      document.getElementById('modalQtyDisplay').textContent = '1';
+
+      selectModalSize('M');
+      setModalImageTab(0);
+      updateDtfMockupPreview();
+      updateModalLivePrice();
+
+      document.getElementById('productModal').classList.remove('hidden');
+    }
+
+    function closeProductModal() {
+      document.getElementById('productModal').classList.add('hidden');
+    }
+
+    // Toggle up to 3 product images (0: Full Model, 1: Fleece & Metal Zipper Zoom, 2: Interactive DTF Mockup)
+    function setModalImageTab(tabIndex) {
+      const img = document.getElementById('modalGalleryImg');
+      const dtfStage = document.getElementById('dtfLiveMockupStage');
+      const badge = document.getElementById('galleryViewBadge');
+
+      document.querySelectorAll('.img-tab-btn').forEach((btn, idx) => {
+        if (idx === tabIndex) {
+          btn.className = 'img-tab-btn py-2 px-2 rounded-xl border-2 border-gold bg-gold-tint text-[11px] font-bold text-charcoal flex items-center justify-center gap-1.5 transition';
+        } else {
+          btn.className = 'img-tab-btn py-2 px-2 rounded-xl border border-[#E5DEC9] bg-white text-[11px] font-semibold text-neutral-600 flex items-center justify-center gap-1.5 transition';
+        }
+      });
+
+      if (tabIndex === 0) {
+        dtfStage.classList.add('hidden');
+        img.classList.remove('hidden');
+        img.dataset.fallbackStep = '0';
+        img.src = activeModalProduct.image;
+        img.style.transform = 'scale(1)';
+        img.style.transformOrigin = 'center top';
+        badge.textContent = '1/3 • Full Look';
+      } else if (tabIndex === 1) {
+        dtfStage.classList.add('hidden');
+        img.classList.remove('hidden');
+        img.dataset.fallbackStep = '0';
+        img.src = activeModalProduct.image;
+        // Close-up zoom into fleece & metal zipper detail
+        img.style.transform = 'scale(1.85)';
+        img.style.transformOrigin = '50% 56%';
+        badge.textContent = '2/3 • 380+ GSM Fleece & Metal Zip';
+      } else {
+        img.classList.add('hidden');
+        dtfStage.classList.remove('hidden');
+        badge.textContent = '3/3 • Live DTF Placement';
+        updateDtfMockupPreview();
+      }
+    }
+
+    function toggleModalSizeChart() {
+      document.getElementById('modalSizeChartBox').classList.toggle('hidden');
+    }
+
+    function selectModalSize(size) {
+      modalSelectedSize = size;
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        if (btn.dataset.size === size) {
+          btn.className = 'size-btn py-2.5 rounded-xl border-2 border-gold bg-gold-tint text-xs font-extrabold text-charcoal shadow-xs';
+        } else {
+          btn.className = 'size-btn py-2.5 rounded-xl border border-[#E2DAD0] bg-white text-xs font-bold text-charcoal hover:border-gold/50';
+        }
+      });
+    }
+
+    function changeModalQty(delta) {
+      modalQty = Math.max(1, modalQty + delta);
+      document.getElementById('modalQtyDisplay').textContent = modalQty;
+      updateModalLivePrice();
+    }
+
+    function toggleDtfAddon() {
+      modalHasDtf = document.getElementById('dtfCheckbox').checked;
+      const workspace = document.getElementById('dtfWorkspace');
+      const card = document.getElementById('dtfAddonCard');
+
+      if (modalHasDtf) {
+        workspace.classList.remove('hidden');
+        card.classList.add('border-gold', 'bg-gold-tint/20');
+        document.getElementById('processedPngThumb').src = processedTransparentPngUrl;
+        setModalImageTab(2); // Automatically show the 4-position DTF preview stage
+      } else {
+        workspace.classList.add('hidden');
+        card.classList.remove('border-gold', 'bg-gold-tint/20');
+        setModalImageTab(0);
+      }
+      updateModalLivePrice();
+    }
+
+    function updateModalLivePrice() {
+      const existingCartQty = cart.reduce((sum, i) => sum + i.qty, 0);
+      const projectedTotalQty = existingCartQty + modalQty;
+      // 1 pc = 699 Tk; 2 or more pcs = 650 Tk each
+      const unitPrice = (modalQty >= 2 || projectedTotalQty >= 2) ? 650 : 699;
+      const dtfExtra = modalHasDtf ? (200 * modalQty) : 0;
+      const itemTotal = (unitPrice * modalQty) + dtfExtra;
+
+      document.getElementById('modalItemLivePrice').textContent = `৳${itemTotal.toLocaleString()}`;
+      document.getElementById('modalPriceHint').textContent = unitPrice === 650
+        ? `Combo Offer Applied: ৳650/পিস (প্রতি পিসে ৳50 ছাড়!)`
+        : `১ পিস = ৳699 (২+ পিস নিলে ৳650 করে)`;
+    }
+
+    // 8. CLIENT-SIDE AUTOMATIC BACKGROUND REMOVER (TRANSPARENT PNG EXPORT)
+    function handleDtfFileUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          rawUploadedImageObj = img;
+          reprocessBgRemoval();
+          setModalImageTab(2);
+          showToast('Image uploaded & background removed to PNG!');
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function reprocessBgRemoval() {
+      if (!rawUploadedImageObj) return;
+      const tolerance = parseInt(document.getElementById('bgToleranceSlider').value, 10);
+      document.getElementById('bgToleranceVal').textContent = tolerance;
+
+      const canvas = document.getElementById('bgRemovalCanvas');
+      const ctx = canvas.getContext('2d');
+
+      // Scale down oversized uploads cleanly while keeping crisp DTF print quality
+      const maxDim = 600;
+      let w = rawUploadedImageObj.width;
+      let h = rawUploadedImageObj.height;
+      if (w > maxDim || h > maxDim) {
+        const ratio = Math.min(maxDim / w, maxDim / h);
+        w = Math.round(w * ratio);
+        h = Math.round(h * ratio);
+      }
+
+      canvas.width = w;
+      canvas.height = h;
+      ctx.clearRect(0, 0, w, h);
+      ctx.drawImage(rawUploadedImageObj, 0, 0, w, h);
+
+      const imgData = ctx.getImageData(0, 0, w, h);
+      const data = imgData.data;
+
+      // Sample corner pixel as background reference color (supports white, light gray, or solid backdrop)
+      const bgR = data[0];
+      const bgG = data[1];
+      const bgB = data[2];
+
+      for (let i = 0; i < data.length; i += 4) {
+        const r = data[i];
+        const g = data[i + 1];
+        const b = data[i + 2];
+
+        // Distance from corner background color
+        const distCorner = Math.sqrt(
+          Math.pow(r - bgR, 2) +
+          Math.pow(g - bgG, 2) +
+          Math.pow(b - bgB, 2)
+        );
+
+        // Also check pure white distance
+        const distWhite = Math.sqrt(
+          Math.pow(r - 255, 2) +
+          Math.pow(g - 255, 2) +
+          Math.pow(b - 255, 2)
+        );
+
+        const minDist = Math.min(distCorner, distWhite);
+
+        if (minDist < tolerance) {
+          data[i + 3] = 0; // Transparent alpha
+        } else if (minDist < tolerance + 16) {
+          // Smooth anti-aliased edge feathering
+          data[i + 3] = Math.round(((minDist - tolerance) / 16) * 255);
+        }
+      }
+
+      ctx.putImageData(imgData, 0, 0);
+      processedTransparentPngUrl = canvas.toDataURL('image/png');
+
+      document.getElementById('processedPngThumb').src = processedTransparentPngUrl;
+      updateDtfMockupPreview();
+    }
+
+    function downloadProcessedPng() {
+      if (!processedTransparentPngUrl) return;
+      const a = document.createElement('a');
+      a.href = processedTransparentPngUrl;
+      a.download = `NORAH-DTF-Artwork-${Date.now()}.png`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    // 9. 4-POSITION INTERACTIVE DTF SLIDER & LIVE PREVIEW
+    function renderDtfPositionCards() {
+      const slider = document.getElementById('dtfPositionSlider');
+      slider.innerHTML = dtfPositions.map((pos, idx) => `
+        <button type="button" onclick="selectDtfPosition(${idx})" id="dtfPosCard${idx}"
+          class="snap-start min-w-[132px] p-2.5 rounded-2xl border-2 ${idx === 0 ? 'border-gold bg-gold-tint' : 'border-[#E5DEC9] bg-white'} text-left shrink-0 transition">
+          <span class="text-[10px] font-bold uppercase text-gold-dark block">Option ${idx + 1}</span>
+          <span class="text-xs font-extrabold text-charcoal block mt-0.5">${pos.name}</span>
+          <span class="text-[10px] text-neutral-500 block">${pos.subtitle}</span>
+        </button>
+      `).join('');
+    }
+
+    function selectDtfPosition(index) {
+      modalDtfPosIndex = index;
+      const pos = dtfPositions[index];
+
+      dtfPositions.forEach((_, idx) => {
+        const card = document.getElementById(`dtfPosCard${idx}`);
+        if (card) {
+          card.className = idx === index
+            ? 'snap-start min-w-[132px] p-2.5 rounded-2xl border-2 border-gold bg-gold-tint text-left shrink-0 transition'
+            : 'snap-start min-w-[132px] p-2.5 rounded-2xl border border-[#E5DEC9] bg-white text-left shrink-0 transition';
+        }
+      });
+
+      document.getElementById('dtfPosCounter').textContent = `${index + 1} / 4`;
+      document.getElementById('selectedDtfPositionName').textContent = `${pos.name} (${pos.subtitle})`;
+      updateDtfMockupPreview();
+    }
+
+    function updateDtfMockupPreview() {
+      const pos = dtfPositions[modalDtfPosIndex];
+      const frontGroup = document.getElementById('hoodieFrontGroup');
+      const backGroup = document.getElementById('hoodieBackGroup');
+      const wrapper = document.getElementById('dtfArtworkOverlayWrapper');
+      const img = document.getElementById('dtfArtworkOverlayImg');
+
+      if (pos.view === 'back') {
+        frontGroup.classList.add('hidden');
+        backGroup.classList.remove('hidden');
+      } else {
+        backGroup.classList.add('hidden');
+        frontGroup.classList.remove('hidden');
+      }
+
+      wrapper.setAttribute('style', `${pos.style} position: absolute; pointer-events: none; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center;`);
+      img.src = processedTransparentPngUrl;
+      document.getElementById('mockupPositionLabel').textContent = `${pos.name} (${pos.subtitle})`;
+    }
+
+    // Add configured hoodie to cart
+    function confirmAddItemToCart() {
+      const pos = dtfPositions[modalDtfPosIndex];
+      cart.push({
+        uid: Date.now() + Math.random(),
+        productId: activeModalProduct.id,
+        size: modalSelectedSize,
+        qty: modalQty,
+        hasDtf: modalHasDtf,
+        dtfPosition: pos,
+        dtfPngDataUrl: modalHasDtf ? processedTransparentPngUrl : null
+      });
+
+      closeProductModal();
+      renderCartAndBill();
+      showToast(`${activeModalProduct.name} (${modalSelectedSize}) added to your order!`);
+      scrollToCheckout();
+    }
+
+    // 10. CART & DYNAMIC PRICING ENGINE
+    // Pricing rules:
+    // - 1 hoodie = 699 Tk
+    // - 2 or more hoodies = 650 Tk each (shows regular 699 Tk subtotal & 50 Tk/pc discount)
+    // - DTF Print checked = +200 Tk per printed hoodie
+    // - Delivery: Dhaka = 80 Tk, Outside Dhaka = 150 Tk
+    function calculateBill() {
+      const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+      const isCombo = totalQty >= 2;
+      const unitRate = isCombo ? 650 : 699;
+
+      const regularSubtotal = totalQty * 699;
+      const discountedSubtotal = totalQty * unitRate;
+      const totalDiscount = regularSubtotal - discountedSubtotal; // 50 Tk * totalQty when >= 2
+
+      const dtfQty = cart.reduce((acc, item) => acc + (item.hasDtf ? item.qty : 0), 0);
+      const dtfTotal = dtfQty * 200;
+
+      const cityVal = document.getElementById('custCity').value;
+      const deliveryCharge = (cityVal === '' || cityVal === 'Dhaka') ? 80 : 150;
+      const deliveryLabel = cityVal === '' ? 'Dhaka Default' : (cityVal === 'Dhaka' ? 'Inside Dhaka' : `Outside Dhaka (${cityVal})`);
+
+      const grandTotal = discountedSubtotal + dtfTotal + deliveryCharge;
+
+      return {
+        totalQty,
+        isCombo,
+        unitRate,
+        regularSubtotal,
+        discountedSubtotal,
+        totalDiscount,
+        dtfQty,
+        dtfTotal,
+        deliveryCharge,
+        deliveryLabel,
+        grandTotal
+      };
+    }
+
+    function updateCartItemQty(uid, delta) {
+      const idx = cart.findIndex(i => i.uid === uid);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        if (cart.length === 1) {
+          cart[idx].qty = 1;
+          showToast('Minimum 1 hoodie required in bag.');
+        } else {
+          cart.splice(idx, 1);
+        }
+      }
+      renderCartAndBill();
+    }
+
+    function renderCartAndBill() {
+      const container = document.getElementById('cartItemsContainer');
+      const bill = calculateBill();
+
+      container.innerHTML = cart.map(item => {
+        const prod = products.find(p => p.id === item.productId) || products[0];
+        return `
+          <div class="bg-cream rounded-2xl p-3 border border-[#EAE2D6] flex gap-3 items-center">
+            <img src="${prod.image}" alt="${prod.name}" onerror="handleImageFallback(this, '${prod.id}')" class="w-16 h-20 rounded-xl object-cover object-top border border-[#DFD7CA] shrink-0" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <h5 class="font-serif text-base font-bold text-charcoal truncate">${prod.name} Hoodie</h5>
+                <span class="text-xs font-extrabold text-charcoal">৳${(bill.unitRate * item.qty + (item.hasDtf ? 200 * item.qty : 0)).toLocaleString()}</span>
+              </div>
+              <p class="text-[11px] text-neutral-600 mt-0.5">
+                Size: <strong>${item.size}</strong> • Rate: <strong>৳${bill.unitRate}/pc</strong>
+              </p>
+              ${item.hasDtf ? `
+                <div class="mt-1.5 flex items-center gap-1.5 bg-gold-tint border border-gold/30 px-2 py-1 rounded-lg">
+                  <img src="${item.dtfPngDataUrl}" class="w-5 h-5 object-contain transparency-grid rounded" />
+                  <span class="text-[10px] font-bold text-gold-dark truncate">+DTF: ${item.dtfPosition.name} (+৳200)</span>
+                </div>
+              ` : ''}
+              <div class="mt-2 flex items-center justify-between">
+                <div class="inline-flex items-center gap-2.5 bg-white border border-[#E2DAD0] rounded-xl px-2 py-0.5">
+                  <button type="button" onclick="updateCartItemQty(${item.uid}, -1)" class="text-xs font-bold px-1">−</button>
+                  <span class="text-xs font-extrabold">${item.qty}</span>
+                  <button type="button" onclick="updateCartItemQty(${item.uid}, 1)" class="text-xs font-bold px-1">+</button>
+                </div>
+                <button type="button" onclick="openProductModal('${prod.id}')" class="text-[10px] font-semibold text-gold-dark underline">
+                  Customize DTF
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Update Live Bill DOM
+      document.getElementById('billTotalQty').textContent = bill.totalQty;
+      document.getElementById('billRegularSubtotal').textContent = `৳${bill.regularSubtotal.toLocaleString()}`;
+
+      const discountRow = document.getElementById('billDiscountRow');
+      if (bill.isCombo) {
+        discountRow.classList.remove('hidden');
+        document.getElementById('billDiscountQty').textContent = bill.totalQty;
+        document.getElementById('billDiscountAmount').textContent = `- ৳${bill.totalDiscount.toLocaleString()}`;
+      } else {
+        discountRow.classList.add('hidden');
+      }
+
+      const dtfRow = document.getElementById('billDtfRow');
+      if (bill.dtfQty > 0) {
+        dtfRow.classList.remove('hidden');
+        document.getElementById('billDtfCount').textContent = bill.dtfQty;
+        document.getElementById('billDtfAmount').textContent = `+ ৳${bill.dtfTotal.toLocaleString()}`;
+      } else {
+        dtfRow.classList.add('hidden');
+      }
+
+      document.getElementById('billDeliveryZone').textContent = bill.deliveryLabel;
+      document.getElementById('billDeliveryCharge').textContent = `৳${bill.deliveryCharge}`;
+      document.getElementById('billGrandTotal').textContent = `৳${bill.grandTotal.toLocaleString()}`;
+
+      // Update Header & Sticky Bottom Bar
+      document.getElementById('headerCartTotal').textContent = `৳${bill.grandTotal.toLocaleString()}`;
+      document.getElementById('headerCartBadge').textContent = bill.totalQty;
+      document.getElementById('btnSubmitTotal').textContent = `• ৳${bill.grandTotal.toLocaleString()}`;
+      document.getElementById('stickyBarTotal').textContent = `৳${bill.grandTotal.toLocaleString()}`;
+      document.getElementById('stickyBarSummary').textContent = `${bill.totalQty} Hoodie${bill.totalQty > 1 ? 's' : ''} • ${bill.deliveryLabel}`;
+
+      const savingsPill = document.getElementById('stickyBarSavings');
+      if (bill.isCombo) {
+        savingsPill.classList.remove('hidden');
+        savingsPill.textContent = `Saved ৳${bill.totalDiscount}`;
+      } else {
+        savingsPill.classList.add('hidden');
+      }
+    }
+
+    function updateDeliveryByCity() {
+      const city = document.getElementById('custCity').value;
+      const hint = document.getElementById('cityDeliveryHint');
+      if (city === 'Dhaka') {
+        hint.textContent = 'ঢাকার ভিতরে ডেলিভারি: ৳80 যুক্ত হয়েছে ✓';
+      } else if (city !== '') {
+        hint.textContent = `ঢাকার বাইরে (${city}): ৳150 যুক্ত হয়েছে ✓`;
+      } else {
+        hint.textContent = 'ঢাকায়: ৳80 | ঢাকার বাইরে: ৳150';
+      }
+      renderCartAndBill();
+    }
+
+    // Payment method sub-selector
+    function toggleMobileWalletSub(show) {
+      const box = document.getElementById('mobileWalletOptions');
+      if (show) {
+        box.classList.remove('hidden');
+      } else {
+        box.classList.add('hidden');
+      }
+    }
+
+    function selectWallet(walletName, btnEl) {
+      selectedMobileWallet = walletName;
+      document.querySelectorAll('.wallet-pill').forEach(b => {
+        b.className = 'wallet-pill py-1.5 px-2 rounded-xl border border-[#E2DAD0] bg-white text-charcoal text-xs font-semibold';
+      });
+      const brandColors = {
+        bKash: 'bg-[#E2136E] border-[#E2136E] text-white',
+        Nagad: 'bg-[#F6921E] border-[#F6921E] text-white',
+        Rocket: 'bg-[#8C3494] border-[#8C3494] text-white'
+      };
+      btnEl.className = `wallet-pill py-1.5 px-2 rounded-xl border text-xs font-bold ${brandColors[walletName]}`;
+    }
+
+    // 11. VALIDATE & SHOW FINAL ORDER SUMMARY PREVIEW MODAL
+    function handleReviewOrder(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const address = document.getElementById('custAddress').value.trim();
+      const city = document.getElementById('custCity').value;
+      const agreed = document.getElementById('agreeTerms').checked;
+
+      if (!name) {
+        showToast('Please enter your Full Name.');
+        document.getElementById('custName').focus();
+        return;
+      }
+      if (!phone || phone.length < 11) {
+        showToast('Please enter a valid 11-digit Phone Number.');
+        document.getElementById('custPhone').focus();
+        return;
+      }
+      if (!address) {
+        showToast('Please enter your Detailed Address.');
+        document.getElementById('custAddress').focus();
+        return;
+      }
+      if (!city) {
+        showToast('Please select your City / District.');
+        document.getElementById('custCity').focus();
+        return;
+      }
+      if (!agreed) {
+        showToast('Please agree to the Terms & Conditions to continue.');
+        return;
+      }
+
+      const bill = calculateBill();
+      const email = document.getElementById('custEmail').value.trim() || 'N/A';
+      const altPhone = document.getElementById('custAltPhone').value.trim() || 'N/A';
+      const note = document.getElementById('custNote').value.trim() || 'None';
+      let payMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+      if (payMethod === 'Mobile Wallet') {
+        payMethod = `Mobile Wallet (${selectedMobileWallet})`;
+      }
+
+      const itemsHtml = cart.map((item, idx) => {
+        const prod = products.find(p => p.id === item.productId);
+        return `
+          <div class="bg-cream p-3 rounded-2xl border border-[#EAE2D6] space-y-2">
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-bold text-charcoal">${idx + 1}. ${prod.name} Zipper Hoodie</p>
+                <p class="text-[11px] text-neutral-600">Size: <strong>${item.size}</strong> • Qty: <strong>${item.qty}</strong> × ৳${bill.unitRate}</p>
+              </div>
+              <span class="font-bold text-charcoal">৳${(item.qty * bill.unitRate + (item.hasDtf ? item.qty * 200 : 0)).toLocaleString()}</span>
+            </div>
+            ${item.hasDtf ? `
+              <div class="bg-white p-2 rounded-xl border border-gold/40 flex items-center gap-2.5">
+                <img src="${item.dtfPngDataUrl}" class="w-11 h-11 object-contain transparency-grid rounded-lg border" />
+                <div>
+                  <span class="text-[10px] font-bold text-gold-dark block">DTF Custom Print (+৳200/pc)</span>
+                  <span class="text-[11px] font-semibold text-charcoal">Side: ${item.dtfPosition.name} (${item.dtfPosition.subtitle})</span>
+                  <span class="text-[10px] text-emerald-700 block">✓ Background-Removed PNG Attached</span>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('orderPreviewContent').innerHTML = `
+        <div class="bg-gold-tint border border-gold/30 rounded-2xl p-3 space-y-1">
+          <p class="font-bold text-charcoal text-sm">${name}</p>
+          <p class="text-neutral-700">📞 ${phone} ${altPhone !== 'N/A' ? `| Alt: ${altPhone}` : ''}</p>
+          ${email !== 'N/A' ? `<p class="text-neutral-600">✉️ ${email}</p>` : ''}
+          <p class="text-neutral-700">📍 ${address}, <strong>${city}</strong></p>
+          <p class="text-neutral-600">💳 Payment: <strong>${payMethod}</strong></p>
+          ${note !== 'None' ? `<p class="text-neutral-600">📝 Note: ${note}</p>` : ''}
+          <p class="text-[11px] font-semibold text-gold-dark pt-1">🚚 Delivery within 2-3 Days after confirmation</p>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-bold text-charcoal">Items Ordered:</p>
+          ${itemsHtml}
+        </div>
+
+        <div class="bg-cream rounded-2xl p-3 border border-[#EAE2D6] space-y-1.5">
+          <div class="flex justify-between"><span>Subtotal (${bill.totalQty} pcs):</span><span>৳${bill.discountedSubtotal}</span></div>
+          ${bill.isCombo ? `<div class="flex justify-between text-emerald-700 font-semibold"><span>Combo Savings (৳50/pc):</span><span>-৳${bill.totalDiscount}</span></div>` : ''}
+          ${bill.dtfTotal > 0 ? `<div class="flex justify-between text-gold-dark font-semibold"><span>DTF Print Charge:</span><span>+৳${bill.dtfTotal}</span></div>` : ''}
+          <div class="flex justify-between"><span>Delivery (${city}):</span><span>৳${bill.deliveryCharge}</span></div>
+          <div class="flex justify-between text-sm font-extrabold text-charcoal border-t pt-2">
+            <span>Grand Total:</span>
+            <span>৳${bill.grandTotal.toLocaleString()}</span>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('orderPreviewModal').classList.remove('hidden');
+    }
+
+    function closeOrderPreviewModal() {
+      document.getElementById('orderPreviewModal').classList.add('hidden');
+    }
+
+    // 12. TELEGRAM BOT + GROUP & GOOGLE SHEETS SUBMISSION
+    function dataURLtoBlob(dataurl) {
+      const arr = dataurl.split(',');
+      const mime = arr[0].match(/:(.*?);/)[1];
+      const bstr = atob(arr[1]);
+      let n = bstr.length;
+      const u8arr = new Uint8Array(n);
+      while (n--) {
+        u8arr[n] = bstr.charCodeAt(n);
+      }
+      return new Blob([u8arr], { type: mime });
+    }
+
+    async function submitOrderToTelegramAndSheet() {
+      const btn = document.getElementById('finalPlaceOrderBtn');
+      btn.disabled = true;
+      btn.textContent = 'Sending Order...';
+
+      const orderId = 'NL-' + Math.floor(100000 + Math.random() * 900000);
+      const bill = calculateBill();
+
+      const name = document.getElementById('custName').value.trim();
+      const email = document.getElementById('custEmail').value.trim() || 'N/A';
+      const phone = document.getElementById('custPhone').value.trim();
+      const altPhone = document.getElementById('custAltPhone').value.trim() || 'N/A';
+      const address = document.getElementById('custAddress').value.trim();
+      const city = document.getElementById('custCity').value;
+      const note = document.getElementById('custNote').value.trim() || 'None';
+      let payMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+      if (payMethod === 'Mobile Wallet') payMethod = `Mobile Wallet (${selectedMobileWallet})`;
+
+      const itemsSummaryLines = cart.map((item, idx) => {
+        const prod = products.find(p => p.id === item.productId);
+        const dtfText = item.hasDtf ? ` | DTF: YES (${item.dtfPosition.name} - ${item.dtfPosition.subtitle})` : ' | DTF: NO';
+        return `${idx + 1}. ${prod.name} | Size: ${item.size} | Qty: ${item.qty}${dtfText}`;
+      }).join('\n');
+
+      const telegramMessage =
+`🛍️ *NEW ORDER — NORAH LIFESTYLE*
+🆔 *Order ID:* \`${orderId}\`
+━━━━━━━━━━━━━━━━━━
+👤 *Customer:* ${name}
+📞 *Phone:* ${phone}
+📱 *Alt Phone:* ${altPhone}
+✉️ *Email:* ${email}
+📍 *Address:* ${address}
+🏙️ *City/District:* ${city}
+💳 *Payment:* ${payMethod}
+📝 *Note:* ${note}
+━━━━━━━━━━━━━━━━━━
+🧥 *Ordered Items:*
+${itemsSummaryLines}
+━━━━━━━━━━━━━━━━━━
+💰 *Regular Subtotal:* ৳${bill.regularSubtotal}
+🎁 *Combo Discount:* -৳${bill.totalDiscount}
+🎨 *DTF Print Add-on:* +৳${bill.dtfTotal}
+🚚 *Delivery (${city}):* ৳${bill.deliveryCharge}
+✅ *GRAND TOTAL:* *৳${bill.grandTotal}*`;
+
+      // Retrieve saved Telegram & Google Sheets credentials from localStorage
+      const tgToken = localStorage.getItem('norah_tg_token') || '';
+      const tgChatId = localStorage.getItem('norah_tg_chat_id') || '';
+      const sheetUrl = localStorage.getItem('norah_sheet_url') || '';
+
+      try {
+        // 1. Send to Telegram Bot & Group if configured
+        if (tgToken && tgChatId) {
+          await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              chat_id: tgChatId,
+              text: telegramMessage,
+              parse_mode: 'Markdown'
+            })
+          });
+
+          // Send any attached Background-Removed PNG files directly to Telegram Group as Document (preserves transparent PNG!)
+          for (const item of cart) {
+            if (item.hasDtf && item.dtfPngDataUrl) {
+              const prod = products.find(p => p.id === item.productId);
+              const pngBlob = dataURLtoBlob(item.dtfPngDataUrl);
+              const formData = new FormData();
+              formData.append('chat_id', tgChatId);
+              formData.append('document', pngBlob, `${orderId}_${prod.name}_${item.dtfPosition.id}.png`);
+              formData.append('caption', `🎨 DTF Transparent PNG for ${orderId}\nHoodie: ${prod.name} (${item.size})\nPlacement: ${item.dtfPosition.name} (${item.dtfPosition.subtitle})`);
+
+              await fetch(`https://api.telegram.org/bot${tgToken}/sendDocument`, {
+                method: 'POST',
+                body: formData
+              });
+            }
+          }
+        }
+
+        // 2. Send row to Google Sheets Webhook if configured
+        if (sheetUrl) {
+          await fetch(sheetUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              timestamp: new Date().toISOString(),
+              orderId,
+              brand: 'NORAH LIFESTYLE',
+              name,
+              phone,
+              altPhone,
+              email,
+              address,
+              city,
+              paymentMethod: payMethod,
+              note,
+              items: itemsSummaryLines,
+              totalQty: bill.totalQty,
+              discount: bill.totalDiscount,
+              dtfCharge: bill.dtfTotal,
+              deliveryCharge: bill.deliveryCharge,
+              grandTotal: bill.grandTotal
+            })
+          });
+        }
+      } catch (err) {
+        console.warn('Integration dispatch notice:', err);
+      }
+
+      // Reset button & show receipt modal
+      btn.disabled = false;
+      btn.innerHTML = '<span>Place Final Order</span><span>✓</span>';
+      closeOrderPreviewModal();
+
+      document.getElementById('successOrderIdBadge').textContent = `Order ID: ${orderId}`;
+      const hasAnyDtf = cart.some(i => i.hasDtf);
+      if (hasAnyDtf) {
+        document.getElementById('successPngDownloadArea').classList.remove('hidden');
+      } else {
+        document.getElementById('successPngDownloadArea').classList.add('hidden');
+      }
+
+      document.getElementById('orderSuccessModal').classList.remove('hidden');
+    }
+
+    function closeSuccessModal() {
+      document.getElementById('orderSuccessModal').classList.add('hidden');
+    }
+
+    // 13. ADMIN SETTINGS FOR TELEGRAM BOT & GOOGLE SHEET
+    function openAdminSettings() {
+      loadAdminSettingsToInputs();
+      document.getElementById('adminSettingsModal').classList.remove('hidden');
+    }
+
+    function closeAdminSettings() {
+      document.getElementById('adminSettingsModal').classList.add('hidden');
+    }
+
+    function loadAdminSettingsToInputs() {
+      document.getElementById('cfgTgToken').value = localStorage.getItem('norah_tg_token') || '';
+      document.getElementById('cfgTgChatId').value = localStorage.getItem('norah_tg_chat_id') || '';
+      document.getElementById('cfgSheetUrl').value = localStorage.getItem('norah_sheet_url') || '';
+    }
+
+    function saveAdminSettings() {
+      localStorage.setItem('norah_tg_token', document.getElementById('cfgTgToken').value.trim());
+      localStorage.setItem('norah_tg_chat_id', document.getElementById('cfgTgChatId').value.trim());
+      localStorage.setItem('norah_sheet_url', document.getElementById('cfgSheetUrl').value.trim());
+      closeAdminSettings();
+      showToast('Telegram Bot & Google Sheet settings saved!');
+    }
+
+    async function testTelegramConnection() {
+      const token = document.getElementById('cfgTgToken').value.trim();
+      const chatId = document.getElementById('cfgTgChatId').value.trim();
+      if (!token || !chatId) {
+        showToast('Enter both Bot Token and Group Chat ID first.');
+        return;
+      }
+      try {
+        const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            chat_id: chatId,
+            text: '✅ NORAH LIFESTYLE Store Connected! Order notifications & DTF PNG files will arrive here.'
+          })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          showToast('Test message sent to your Telegram Group!');
+        } else {
+          showToast('Telegram error: ' + (data.description || 'Check Token/Chat ID'));
+        }
+      } catch (e) {
+        showToast('Network error testing Telegram Bot.');
+      }
+    }
+
+    function openPolicyModal() {
+      document.getElementById('policyModal').classList.remove('hidden');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastText').textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3200);
+    }
+  </script>
+</body>
+</html>
